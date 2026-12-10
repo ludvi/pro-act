@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the accompanying paper."
+title: "PRO-ACT: Action-Preserving Event-to-Case Correlation for Longitudinal Mental Health Care Pathways"
+type: software
+authors:
+  - family-names: Sacco
+    given-names: Ludovica
+    affiliation: University of Trento
+  - family-names: "D’Alessandro"
+    given-names: Alessandro
+    affiliation: Azienda Sanitaria Provinciale di Cosenza
+  - family-names: Fiore
+    given-names: Sandro
+    affiliation: University of Trento
+preferred-citation:
+  type: conference-paper
+  title: "PRO-ACT: Action-Preserving Event-to-Case Correlation for Longitudinal Mental Health Care Pathways"
+  authors:
+    - family-names: Sacco
+      given-names: Ludovica
+    - family-names: "D’Alessandro"
+      given-names: Alessandro
+    - family-names: Fiore
+      given-names: Sandro
+  year: 2027
+  collection-title: "Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing"
+  doi: 10.1145/3863959.3873550
+  publisher:
+    name: ACM
