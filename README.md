@@ -40,6 +40,7 @@ The final-holdout experiment writes to `reproduced/holdout/`. The anchor-corrupt
 | `run_final_holdout.py` | Confirmatory experiment runner |
 | `experiments/noisy_anchor/` | Sensitivity code and 600 run-level rows / 30 summaries |
 | `results/` | Exploratory results, retained for audit/tests |
+| `results_holdout/` | Original run-level data, summaries, seed manifest, paired contrasts |
 | `data/` and `artifact/` | Example replay templates and synthetic event / OCEL examples |
 | `tests/` | Verification and tests |
 
