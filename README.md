@@ -29,7 +29,7 @@ python experiments/noisy_anchor/noisy_anchor.py . reproduced/noisy_anchor
 
 ```
 
-The final-holdout experiment writes to `reproduced/holdout/`. The anchor-corruption experiment writes to `reproduced/noisy_anchor/`. Both take an optional `--output PATH` argument.
+The final-holdout experiment writes to `reproduced/holdout/`. The anchor-corruption experiment writes to `reproduced/noisy_anchor/`. The first takes an optional `--output PATH` argument.
 
 
 ## Repository map
