@@ -11,7 +11,6 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[test]'
 python -m pytest -q
-python scripts/verify_frozen.py
 ```
 
 The cependency specification is `requirements.txt` records the versions of the main packages used in the packaging verification.
@@ -39,7 +38,7 @@ python experiments/noisy_anchor/noisy_anchor.py . reproduced/noisy_anchor
 | `experiments/noisy_anchor/` | Sensitivity code and 600 run-level rows / 30 summaries |
 | `results/` | Exploratory results, retained for audit/tests |
 | `data/` and `artifact/` | Example replay templates and synthetic event / OCEL examples |
-| `scripts/` and `tests/` | Verification, reporting and tests |
+| `tests/` | Verification and tests |
 
 ## Data, ethics and scope
 
