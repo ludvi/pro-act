@@ -10,10 +10,10 @@ import matplotlib.pyplot as plt
 ROOT=Path(sys.argv[1]).resolve(); OUT=Path(sys.argv[2]) if len(sys.argv)>2 else Path(__file__).parent
 OUT.mkdir(parents=True,exist_ok=True)
 sys.path.insert(0,str(ROOT)); sys.path.insert(0,str(ROOT/'src'))
-from run_experiments import _observed_test_frame
-from proact_icpm.generators import generate_mental_health, DEFAULT_COMPATIBILITY as COMP
-from proact_icpm.algorithms import train_transition_model, proact_semantic, proact_hybrid, process_model_greedy
-from proact_icpm.metrics import partition_metrics
+from run_experiments import observed_test_frame
+from proact.generators import generate_mental_health, DEFAULT_COMPATIBILITY as COMP
+from proact.algorithms import train_transition_model, proact_semantic, proact_hybrid, process_model_greedy
+from proact.metrics import partition_metrics
 LEVELS=(0,1,2,5,10); SEEDS=range(23000,23020)
 PARAMS=dict(entities_per_domain=20,anchor_coverage=.85,boundary_recall=.98,false_boundary_rate=.002)
 
