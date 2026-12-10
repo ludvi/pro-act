@@ -21,10 +21,11 @@ Use a disposable copy of the repository: the original runner overwrites the arch
 
 ```bash
 # Runs the benchmark 
-python run_experiments.py 
+export PYTHONHASHSEED=0
+python run_final_holdout.py
 
-# Separate post-review experiment (writes to an independent directory)
-python experiments/noisy_anchor/noisy_anchor.py . reproduced/noisy_anchor
+# Separate post-review experiment
+python experiments/noisy_anchor/noisy_anchor.py .
 
 ```
 
@@ -34,7 +35,7 @@ python experiments/noisy_anchor/noisy_anchor.py . reproduced/noisy_anchor
 | Path | Content |
 |---|---|
 | `src/proact/` | Frozen algorithms, generator, metrics, replay and OCEL utilities |
-| `run_experiments.py` | Confirmatory experiment runner |
+| `run_final_holdout.py` | Confirmatory experiment runner |
 | `experiments/noisy_anchor/` | Sensitivity code and 600 run-level rows / 30 summaries |
 | `results/` | Exploratory results, retained for audit/tests |
 | `data/` and `artifact/` | Example replay templates and synthetic event / OCEL examples |
