@@ -48,10 +48,10 @@ def evaluate():
     rows=[]
     for seed in SEEDS:
         e=generate_mental_health(seed=seed,**PARAMS)
-        pa=process_model_greedy(_observed_test_frame(e),model)
+        pa=process_model_greedy(observed_test_frame(e),model)
         for mode in ('record','episode'):
             for rate in LEVELS:
-                x,meta=corrupt(e,mode,rate,seed); obs=_observed_test_frame(x); assert 'true_case_id' not in obs
+                x,meta=corrupt(e,mode,rate,seed); obs=observed_test_frame(x); assert 'true_case_id' not in obs
                 for name,p in [('Process-aware',pa),('PRO-ACT-S',proact_semantic(obs,COMP)),('PRO-ACT-H',proact_hybrid(obs,COMP,model))]:
                     rows.append(dict(seed=seed,mode=mode,rate=rate,method=name,**meta,**partition_metrics(e.true_case_id,p)))
         print(seed,flush=True)
