@@ -18,7 +18,7 @@ The cependency specification is `requirements.txt` records the versions of the m
 
 ## Reproduction
 
-Use a disposable copy of the repository: the original runner overwrites the archived results and manifest. Do not tune against the spent holdout.
+Use a disposable copy of the repository: the original runner overwrites the archived results and manifest.
 
 ```bash
 # Runs the benchmark 
