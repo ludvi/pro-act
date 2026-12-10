@@ -25,7 +25,7 @@ export PYTHONHASHSEED=0
 python run_final_holdout.py
 
 # Separate post-review experiment
-python experiments/noisy_anchor/noisy_anchor.py .
+python experiments/noisy_anchor/noisy_anchor.py . reproduced/noisy_anchor
 
 ```
 
