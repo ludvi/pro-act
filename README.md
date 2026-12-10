@@ -14,33 +14,30 @@ python -m pytest -q
 python scripts/verify_frozen.py
 ```
 
-The original dependency specification is retained. `requirements-verified.txt` records the versions of the main packages used in the packaging verification, not a recovered lockfile for the original runs.
+The cependency specification is `requirements.txt` records the versions of the main packages used in the packaging verification.
 
 ## Reproduction
 
 Use a disposable copy of the repository: the original runner overwrites the archived results and manifest. Do not tune against the spent holdout.
 
 ```bash
-# Original confirmatory experiments (writes results_holdout/)
-python run_final_holdout.py
+# Runs the benchmark 
+python run_experiments.py 
 
 # Separate post-review experiment (writes to an independent directory)
 python experiments/noisy_anchor/noisy_anchor.py . reproduced/noisy_anchor
 
 ```
 
-`python run_experiments.py` runs the **earlier exploratory benchmark**. See [reproduction guide](docs/REPRODUCIBILITY.md) for precise file mapping and interpretation.
-
 
 ## Repository map
 
 | Path | Content |
 |---|---|
-| `src/proact/` | Original frozen algorithms, generator, metrics, replay and OCEL utilities |
-| `run_final_holdout.py` | Original confirmatory experiment runner |
-| `results_holdout/` | Original run-level data, summaries, seed manifest, paired contrasts |
+| `src/proact/` | Frozen algorithms, generator, metrics, replay and OCEL utilities |
+| `run_experiments.py` | Confirmatory experiment runner |
 | `experiments/noisy_anchor/` | Original sensitivity code and 600 run-level rows / 30 summaries |
-| `results/` | Original earlier exploratory results, retained for audit/tests |
+| `results/` | Exploratory results, retained for audit/tests |
 | `data/` and `artifact/` | Example replay templates and synthetic event / OCEL examples |
 | `scripts/` and `tests/` | Verification, reporting and tests |
 
